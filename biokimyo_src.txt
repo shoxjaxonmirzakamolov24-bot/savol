@@ -1,0 +1,192 @@
+H1: BIOKIMYO FANIDAN SAVOL-JAVOBLAR
+H2: (Stomatologiya fakulteti - standart dastur asosida)
+
+H2: I. NAZARIY SAVOLLAR
+
+Q: 1. Oqsillar: tarkibi, biologik ahamiyati va tuzilish darajalari.
+A: Oqsillar (proteinlar) - aminokislotalardan peptid bog'lari orqali tuzilgan yuqori molekulyar birikmalar. Tarkibida C, H, O, N va S bo'ladi (azot o'rtacha 16%). Funksiyalari: katalitik (fermentlar), tuzilish (kollagen, keratin), transport (gemoglobin), himoya (antitelolar), harakat (aktin, miozin), boshqaruv (gormonlar), retseptor va energetik.
+A: Tuzilish darajalari: 1) Birlamchi - aminokislotalarning peptid bog'i orqali ketma-ketligi; 2) Ikkilamchi - alfa-spiral va beta-buklangan qatlam (vodorod bog'lari); 3) Uchlamchi - polipeptid zanjirining fazoviy buklanishi (ion, vodorod, gidrofob bog'lar, disulfid ko'priklar); 4) To'rtlamchi - bir nechta subbirlikning birlashishi (masalan, gemoglobin 4 ta zanjirdan iborat).
+
+Q: 2. Aminokislotalar: tuzilishi va tasnifi.
+A: Aminokislota tarkibida amino guruh (-NH2), karboksil guruh (-COOH), vodorod va radikal (R) alfa-uglerodga birikkan. Oqsil tarkibida 20 ta asosiy aminokislota uchraydi.
+A: Tasnifi: radikal qutbliligiga ko'ra - gidrofob (alanin, valin, leysin, izoleysin, fenilalanin), qutbli zaryadsiz (serin, treonin, sistein), musbat zaryadli (lizin, arginin, gistidin), manfiy zaryadli (aspartat, glutamat). Almashtirib bo'lmaydigan (essensial) aminokislotalar: valin, leysin, izoleysin, lizin, metionin, treonin, triptofan, fenilalanin (bolalar uchun + gistidin, arginin).
+
+Q: 3. Oqsillarning fizik-kimyoviy xossalari va denaturatsiya.
+A: Oqsillar amfoter xususiyatga ega (izoelektrik nuqtada zaryad nolga teng), kolloid eritma hosil qiladi, gidratlanadi. Denaturatsiya - oqsilning birlamchi tuzilishi saqlangan holda ikkilamchi, uchlamchi va to'rtlamchi tuzilishining buzilishi natijasida biologik faolligini yo'qotishi. Sabablari: yuqori harorat, kislota va ishqorlar, og'ir metall tuzlari, organik erituvchilar, nurlanish. Renaturatsiya - sharoit tiklanganda struktura qayta tiklanishi (ko'pincha qaytmas).
+
+Q: 4. Fermentlar: tabiati, tuzilishi va ta'sir mexanizmi.
+A: Fermentlar - oqsil tabiatli biologik katalizatorlar; reaksiya tezligini faollanish energiyasini kamaytirib oshiradi, reaksiyadan keyin o'zgarmaydi. Oddiy (faqat oqsil) va murakkab (apoferment + koferment/kofaktor) bo'ladi. Faol markaz - substrat biriqadigan va katalitik o'zgarish bo'ladigan qism.
+A: Ta'sir mexanizmi: ferment substrat bilan ferment-substrat kompleksi (ES) hosil qiladi (Fisher "kalit-qulf" va Koshland "induksiyalangan moslashuv" nazariyalari), so'ng mahsulot ajraladi. Ferment substratga va reaksiya turiga nisbatan spetsifik (xosa) bo'ladi.
+
+Q: 5. Fermentlar tasnifi (sinflari).
+A: Xalqaro tasnif bo'yicha 6 sinf: 1) Oksidoreduktazalar - oksidlanish-qaytarilish reaksiyalari (degidrogenazalar, oksidazalar); 2) Transferazalar - guruh ko'chirish (aminotransferazalar, kinazalar); 3) Gidrolazalar - suv ishtirokida parchalash (amilaza, lipaza, peptidazalar); 4) Liazalar - suvsiz ajratish yoki qo'shish; 5) Izomerazalar - izomer hosil qilish; 6) Ligazalar (sintetazalar) - ATF energiyasi hisobiga bog'lash.
+
+Q: 6. Fermentlar faolligiga ta'sir etuvchi omillar.
+A: 1) Harorat - optimal harorat (odamda ~37C) gacha faollik oshadi, undan keyin denaturatsiya tufayli pasayadi; 2) pH - har bir ferment uchun optimal pH bor (pepsin ~1,5-2; tripsin ~8; so'lak amilazasi ~6,8); 3) Substrat va ferment konsentratsiyasi; 4) Aktivatorlar (masalan, Cl- amilaza uchun) va ingibitorlar.
+A: Ingibirlash turlari: qaytar (raqobatli - substratga o'xshash modda faol markaz uchun raqobatlashadi; noraqobatli) va qaytmas (og'ir metallar, fosfororganik moddalar).
+
+Q: 7. Vitaminlar: ta'rifi, tasnifi va biologik ahamiyati.
+A: Vitaminlar - organizm uchun kichik miqdorda zarur, ko'pchiligi sintezlanmaydigan past molekulyar organik moddalar; ko'pi fermentlarning kofermenti vazifasini bajaradi. Yetishmasligi - gipovitaminoz, butunlay yo'qligi - avitaminoz, ortiqchaligi - gipervitaminoz.
+A: Tasnifi: suvda eruvchi (B1, B2, B3/PP, B5, B6, B9, B12, C, H/biotin) va yog'da eruvchi (A, D, E, K). Suvda eruvchilar asosan kofermentlar; yog'da eruvchilar to'planib gipervitaminoz berishi mumkin.
+
+
+Q: 8. Koferment vazifasini bajaruvchi vitaminlar.
+A: B1 (tiamin) - TPF (tiaminpirofosfat), dekarboksillanish; B2 (riboflavin) - FAD, FMN; B3/PP (niatsin) - NAD+, NADP+; B5 (pantoten kislota) - koferment A (KoA); B6 (piridoksin) - piridoksalfosfat, transaminlanish va dekarboksillanish; B9 (fol kislota) - THFK, bir uglerodli guruhlar ko'chirish; B12 (kobalamin) - metilkobalamin; H (biotin) - karboksillash reaksiyalari kofermenti.
+
+Q: 9. Bioenergetika asoslari. ATF va makroergik birikmalar.
+A: Bioenergetika - tirik organizmda energiya almashinuvini o'rganadi. ATF (adenozintrifosfat) - hujayraning universal energiya "valyutasi". Tarkibida ikkita makroergik fosfoangidrid bog'i bor; ATF ADF va Pn ga gidrolizlanganda ~7,3 kkal/mol energiya ajraladi. Boshqa makroergiklar: kreatinfosfat, fosfoenolpiruvat, GTF, atsetil-KoA.
+
+Q: 10. To'qima nafasi (elektron transport zanjiri) va oksidlovchi fosforlanish.
+A: Nafas zanjiri - mitoxondriya ichki membranasidagi 4 ta kompleks; NADH va FADH2 dan elektronlar kislorodgacha ko'chiriladi, oxirida suv hosil bo'ladi. Elektron ko'chishida ajralayotgan energiya hisobiga protonlar membrana orasiga haydaladi (proton gradienti).
+A: Oksidlovchi fosforlanish - proton gradienti energiyasidan ATF-sintaza yordamida ADF+Pn dan ATF sintez qilinishi (xemiosmotik nazariya, Mitchell). NADH dan ~2,5 ATF, FADH2 dan ~1,5 ATF hosil bo'ladi.
+
+Q: 11. Uglevodlar: tasnifi va biologik ahamiyati.
+A: Uglevodlar - polioksialdegid yoki polioksiketonlar. Tasnifi: monosaxaridlar (glyukoza, fruktoza, galaktoza, riboza), oligosaxaridlar (saxaroza, laktoza, maltoza), polisaxaridlar (kraxmal, glikogen, sellyuloza). Funksiyalari: energiya manbai (1 g - 4 kkal), zaxira (glikogen), tuzilish (glikozaminoglikanlar, glikoproteinlar), pentozalar nuklein kislotalar tarkibida.
+
+Q: 12. Glikoliz: bosqichlari va ahamiyati.
+A: Glikoliz - glyukozaning sitozolda piruvatgacha (anaerob - laktatgacha) parchalanishi. 10 ta reaksiya. Tayyorgarlik bosqichida 2 ATF sarflanadi (geksokinaza, fosfofruktokinaza), keyingi bosqichda 4 ATF va 2 NADH hosil bo'ladi.
+A: Sof natija: 1 glyukoza -> 2 piruvat + 2 ATF + 2 NADH. Anaerob sharoitda piruvat laktatga aylanadi (laktatdegidrogenaza), NAD+ tiklanadi. Kislorodsiz sharoitda (mushak, eritrotsit) energiya manbai.
+
+Q: 13. Limon kislota sikli (Krebs sikli).
+A: Mitoxondriya matriksida boradi; atsetil-KoA ning CO2 va H2O gacha to'liq oksidlanishi. Atsetil-KoA oksaloatsetat bilan birikib sitrat hosil qiladi. Bir aylanishda: 3 NADH, 1 FADH2, 1 GTF (=ATF), 2 CO2 hosil bo'ladi.
+A: Ahamiyati: oqsil, uglevod va yog' almashinuvining umumiy yakuniy yo'li; nafas zanjiri uchun qaytaruvchi ekvivalentlar (NADH, FADH2) manbai; biosintezlar uchun oraliq mahsulotlar beradi (amfibolik yo'l).
+
+Q: 14. Glikogen almashinuvi (sintezi va parchalanishi).
+A: Glikogen - glyukozaning zaxira polisaxaridi (jigar va mushakda). Sintez (glikogenez): glyukoza-6-fosfat -> glyukoza-1-fosfat -> UDF-glyukoza -> glikogensintaza zanjirga qo'shadi. Parchalanish (glikogenoliz): glikogenfosforilaza glyukoza-1-fosfat ajratadi.
+A: Jigar glikogeni qondagi glyukoza darajasini ushlab turadi (glyukoza-6-fosfataza bor), mushak glikogeni faqat mushak ehtiyoji uchun. Boshqaruv: adrenalin va glyukagon parchalashni, insulin sintezni faollashtiradi.
+
+Q: 15. Glyukoneogenez.
+A: Glyukoneogenez - uglevod bo'lmagan moddalardan (laktat, glitserin, aminokislotalar, piruvat) glyukoza sintezi; asosan jigarda va qisman buyrakda. Glikolizning aksariyat bosqichlari teskari, lekin 3 ta qaytmas bosqich maxsus fermentlar bilan chetlab o'tiladi (piruvatkarboksilaza, FEP-karboksikinaza, fruktoza-1,6-bisfosfataza, glyukoza-6-fosfataza).
+A: Ahamiyati: ochlik, jismoniy yuk sharoitida qonda glyukoza darajasini ta'minlaydi (miya va eritrotsitlar uchun zarur).
+
+
+Q: 16. Lipidlar: tasnifi va biologik ahamiyati.
+A: Lipidlar - suvda erimaydigan, organik erituvchilarda eriydigan moddalar. Tasnifi: oddiy (neytral yog'lar - triatsilglitserinlar, mumlar), murakkab (fosfolipidlar, glikolipidlar), steroidlar (xolesterin). Funksiyalari: energetik (1 g - 9 kkal), zaxira, tuzilish (membrana), himoya va issiqlik izolyatsiyasi, yog'da eruvchi vitaminlar erituvchisi, gormonlar va o't kislotalari xom ashyosi.
+
+Q: 17. Yog' kislotalarining beta-oksidlanishi.
+A: Beta-oksidlanish - yog' kislotasining mitoxondriyada atsetil-KoA gacha parchalanishi. Yog' kislota avval atsil-KoA ga aylanadi, karnitin yordamida mitoxondriyaga kiradi. Har aylanishda 2 uglerodli atsetil-KoA, 1 FADH2 va 1 NADH ajraladi.
+A: Misol: palmitin kislota (C16) 7 marta aylanib 8 atsetil-KoA, 7 FADH2, 7 NADH beradi. Atsetil-KoA Krebs siklida oksidlanadi - yog'lar energiyaga boy manba.
+
+Q: 18. Keton tanachalar almashinuvi.
+A: Keton tanachalar - atsetoatsetat, beta-gidroksibutirat va atseton; jigarda atsetil-KoA dan sintez bo'ladi (ketogenez). Ochlik, qandli diabet, uglevodsiz ovqatlanishda ko'payadi.
+A: Periferik to'qimalar (mushak, miya - uzoq ochlikda) ularni energiya uchun ishlatadi. Ortiqcha to'planishi ketonemiya, ketonuriya va metabolik atsidozga (ketoatsidoz) olib keladi.
+
+Q: 19. Xolesterin almashinuvi.
+A: Xolesterin - membrana komponenti, o't kislotalari, steroid gormonlar va D vitamini xom ashyosi. Jigarda atsetil-KoA dan sintez bo'ladi (asosiy ferment - GMG-KoA-reduktaza). Qonda lipoproteinlar tarkibida tashiladi: LDL ("yomon") to'qimalarga, HDL ("yaxshi") jigarga qaytaradi.
+A: Ortiqcha LDL aterosklerozga olib keladi. Chiqarilishi - o't kislotalari ko'rinishida o't bilan.
+
+Q: 20. Oqsil almashinuvi. Azot balansi.
+A: Oziq oqsillari oshqozon-ichakda peptidazalar (pepsin, tripsin, ximotripsin) ta'sirida aminokislotalargacha gidrolizlanadi, so'rilib to'qimalarda yangi oqsil sinteziga, energiya va boshqa moddalar sinteziga ishlatiladi.
+A: Azot balansi - kiritilgan va chiqarilgan azot nisbati. Musbat (o'sish, homiladorlik, sog'ayish), manfiy (ochlik, og'ir kasallik, qarish), muvozanat (sog'lom kattalar) bo'ladi.
+
+Q: 21. Aminokislotalarning dezaminlanishi va transaminlanishi.
+A: Transaminlanish - aminoguruhning aminokislotadan keto kislotaga ko'chirilishi (aminotransferazalar, koferment - piridoksalfosfat/B6). AlT va AsT klinikada muhim (jigar, yurak kasalliklarida oshadi).
+A: Dezaminlanish - aminoguruhning ammiak ko'rinishida ajralishi; oksidlovchi dezaminlanish (glutamatdegidrogenaza) eng faol. Natijada ammiak (zaharli) hosil bo'lib, mochevina sikliga yo'naltiriladi.
+
+Q: 22. Mochevina (ornitin) sikli.
+A: Ammiak zaharli, shuning uchun jigarda zararsiz mochevinaga aylantiriladi va siydik bilan chiqariladi. Ornitin sikli: ornitin -> sitrullin -> argininsuksinat -> arginin -> mochevina + ornitin. Bir aylanishda 1 mochevina hosil bo'lib, 2 azot (ammiak va aspartatdan) chiqariladi.
+A: Sikl buzilishi (jigar yetishmovchiligi) qonda ammiak oshishiga (giperammoniemiya) va miya zararlanishiga olib keladi.
+
+Q: 23. Nuklein kislotalar: DNK va RNK tuzilishi.
+A: Nukleotid - azot asosi (purin: adenin, guanin; pirimidin: sitozin, timin/urasil), pentoza (dezoksiriboza/riboza) va fosfat kislotadan iborat. DNK - ikki spiral, qo'shaloq zanjir, asoslar komplementarligi (A-T, G-C, vodorod bog'lari); irsiy axborotni saqlaydi.
+A: RNK - bir zanjirli, riboza va urasil saqlaydi. Turlari: iRNK (axborot), tRNK (tashuvchi), rRNK (ribosoma). Funksiyasi - oqsil sinteziga axborotni amalga oshirish.
+
+Q: 24. Matritsali sintezlar: replikatsiya, transkripsiya, translatsiya.
+A: Replikatsiya - DNK ning ikki barobarlanishi (DNK-polimeraza, yarim konservativ). Transkripsiya - DNK dagi axborotning iRNK ga ko'chirilishi (RNK-polimeraza). Translatsiya - iRNK dagi kodga muvofiq ribosomada oqsil sintezi; tRNK aminokislotalarni keltiradi, genetik kod uchlik (kodon) ko'rinishida.
+
+
+Q: 25. Gormonlar: tasnifi va ta'sir mexanizmi.
+A: Gormonlar - ichki sekretsiya bezlari ishlab chiqaradigan, almashinuvni boshqaruvchi biologik faol moddalar. Kimyoviy tabiatiga ko'ra: oqsil-peptid (insulin, glyukagon, gipofiz gormonlari), aminokislota hosilalari (adrenalin, tiroksin), steroid (kortikosteroidlar, jinsiy gormonlar).
+A: Ta'sir mexanizmi: suvda eruvchi gormonlar membrana retseptoriga ta'sir qilib ikkilamchi vositachi (sАМF) orqali; steroid va tireoid gormonlar hujayra ichiga kirib genlar faolligini boshqaradi.
+
+Q: 26. Qonda glyukoza darajasi va uning boshqarilishi.
+A: Och qoringa normada qonda glyukoza 3,3-5,5 mmol/l. Pasaytiruvchi gormon - insulin (glyukozani hujayraga kiritadi, glikogen sintezini oshiradi). Oshiruvchilar - glyukagon, adrenalin, glyukokortikoidlar, somatotrop gormon.
+A: Giperglikemiya - qandli diabetning asosiy belgisi; gipoglikemiya - miya uchun xavfli (chunki miya asosan glyukozadan oziqlanadi).
+
+Q: 27. Kislota-ishqor muvozanati va bufer sistemalar.
+A: Qon pH si 7,35-7,45 oralig'ida ushlab turiladi. Bufer sistemalar: bikarbonat (eng muhim), fosfat, oqsil va gemoglobin buferi. Buzilishi: atsidoz (pH pasayishi) va alkaloz (pH oshishi); metabolik va respirator turlari bor.
+A: Boshqarishda buferlar, o'pka (CO2 chiqarish) va buyrak (H+ chiqarish, bikarbonat reabsorbsiyasi) ishtirok etadi.
+
+Q: 28. Qonning biokimyoviy tarkibi.
+A: Qon plazmasida oqsillar (albumin, globulinlar, fibrinogen), glyukoza, lipidlar, mineral tuzlar, fermentlar, gormonlar bor. Albumin - onkotik bosim va transport; globulinlar - immunitet va transport; fibrinogen - ivish.
+A: Klinik ko'rsatkichlar: umumiy oqsil 65-85 g/l, glyukoza 3,3-5,5 mmol/l, umumiy xolesterin 3,1-5,2 mmol/l, mochevina 2,5-8,3 mmol/l.
+
+Q: 29. Jigarning biokimyoviy vazifalari va zararsizlantirish.
+A: Jigar - "biokimyoviy laboratoriya": oqsil sintezi (albumin, ivish omillari), mochevina sintezi, glikogen depo, o't sintezi, lipid almashinuvi, vitaminlar va temir zaxirasi.
+A: Zararsizlantirish (detoksikatsiya) ikki faza: 1) oksidlanish/qaytarilish/gidroliz (sitoxrom P450); 2) konyugatsiya (glukuron kislota, sulfat, glitsin bilan birikish) - moddalar suvda eruvchan va chiqariladigan holga keladi.
+
+Q: 30. So'lak (og'iz suyuqligi) biokimyoviy tarkibi va vazifalari.
+A: So'lak 99% suv, qolgan qismi - mineral moddalar (Ca, fosfatlar, kaliy, natriy, bikarbonatlar), oqsillar (mutsin, fermentlar) va organik moddalar. pH ~6,5-7,5.
+A: Fermentlari: alfa-amilaza (kraxmalni parchalaydi), lizotsim (bakteriotsid), maltaza. Vazifalari: ovqat hazmi boshlanishi, og'izni namlash va himoya, tish minerallashuviga ta'sir (Ca va fosfat manbai), bufer ta'sir, o'z-o'zini tozalash.
+
+Q: 31. Tish qattiq to'qimalari (emal, dentin, sement) biokimyosi.
+A: Emal - eng qattiq to'qima, 95-97% mineral (asosan gidroksiapatit Ca10(PO4)6(OH)2), juda kam organik modda va suv. Dentin - 70% mineral, 20% organik (asosan kollagen), 10% suv. Sement tarkibi suyakka yaqin.
+A: Minerallashuvda Ca/P nisbati, ftor (gidroksiapatitni ftorapatitga aylantirib chidamlilikni oshiradi) muhim. Demineralizatsiya (kislota ta'sirida) kariyes boshlanishiga olib keladi.
+
+Q: 32. Suyak to'qimasi biokimyosi. Kollagen.
+A: Suyak organik matriks (asosan I tip kollagen) va mineral komponent (gidroksiapatit) dan iborat. Kollagen - glitsin, prolin, gidroksiprolin va gidroksilizinga boy, uch spiralli oqsil; sintezida C vitamini zarur (gidroksillanish uchun).
+A: Suyak doimo qayta quriladi: osteoblastlar suyak hosil qiladi, osteoklastlar so'radi. Kalsiy-fosfor almashinuvi va gormonlar (paratgormon, kaltsitonin, D vitamini) boshqaradi.
+
+Q: 33. Kalsiy va fosfor almashinuvi hamda uni boshqaruvchi omillar.
+A: Kalsiy - suyak/tish minerali, qon ivishi, mushak qisqarishi, ferment faollashuvi uchun zarur (qonda 2,25-2,75 mmol/l). Fosfat - suyak, ATF, nuklein kislota, fosfolipidlar tarkibida.
+A: Boshqaruv: D vitamini (ichakdan Ca va P so'rilishini oshiradi), paratgormon (qonda Ca oshiradi - suyakdan chiqaradi), kaltsitonin (qonda Ca pasaytiradi - suyakka yotqizadi). D vitamini yetishmasligi bolalarda raxit, kattalarda osteomalyatsiyaga olib keladi.
+
+
+H2: II. AMALIY SAVOLLAR (laboratoriya ishlari)
+
+Q: 1. Oqsilni aniqlashda biuret reaksiyasi.
+A: Biuret reaksiyasi peptid bog'larini aniqlaydi. Ishqoriy muhitda mis (II) sulfat eritmasi qo'shilganda oqsil eritmasi binafsha-siyohrang tusga kiradi (peptid bog'lari Cu2+ bilan kompleks hosil qiladi). Bu - oqsillarga xos umumiy reaksiya; rang intensivligi oqsil miqdoriga proporsional.
+
+Q: 2. Ksantoprotein reaksiyasi.
+A: Aromatik aminokislotalar (tirozin, triptofan, fenilalanin) ni aniqlaydi. Oqsilga konsentrlangan azot kislotasi qo'shib qizdirilganda sariq cho'kma/rang hosil bo'ladi; ishqor qo'shilsa rang to'q sariq (zarg'aldoq) ga o'tadi (aromatik halqaning nitrolanishi).
+
+Q: 3. Oqsillarni cho'ktirish reaksiyalari.
+A: Qaytar cho'ktirish (vissalanish) - to'yingan tuz eritmalari (ammoniy sulfat) bilan, oqsil tabiati saqlanadi. Qaytmas cho'ktirish (denaturatsiya) - og'ir metall tuzlari (Pb, Cu, Hg), konsentrlangan kislotalar, organik erituvchilar, qaynatish bilan. Bu reaksiyalar oqsillarni ajratish va tahlilda qo'llaniladi.
+
+Q: 4. So'lak amilazasi faolligini aniqlash.
+A: So'lak amilazasi kraxmalni dekstrin va maltozagacha gidrolizlaydi. Tajriba: kraxmal eritmasiga so'lak qo'shib inkubatsiya qilinadi, so'ng yod eritmasi tomiziladi. Boshida kraxmal yod bilan ko'k rang beradi; amilaza ta'sirida kraxmal parchalangach rang yo'qoladi (sariq-jigar). Bu fermentning kraxmalni parchalashini ko'rsatadi.
+
+Q: 5. Fermentlar faolligiga harorat va pH ta'sirini o'rganish.
+A: Amilaza ta'sirini turli haroratlarda (0C, 37C, 100C) va turli pH larda sinab ko'riladi. Optimal sharoit (37C, pH ~6,8) da kraxmal tez parchalanadi; 100C da ferment denaturatsiyalanib faolligini yo'qotadi; nooptimal pH da faollik pasayadi.
+
+Q: 6. Qon zardobida glyukoza miqdorini aniqlash.
+A: Asosan glyukozaoksidaza (fermentativ) usuli qo'llaniladi: glyukoza ferment ta'sirida oksidlanadi, hosil bo'lgan rangli mahsulot fotometrda o'lchanadi. Norma och qoringa 3,3-5,5 mmol/l. Diagnostik ahamiyati - qandli diabet tashxisi va nazorati.
+
+Q: 7. Qon zardobida umumiy oqsilni aniqlash.
+A: Biuret usuli bilan: zardobga biuret reaktivi qo'shilib rang intensivligi standartga nisbatan fotometrda o'lchanadi. Norma 65-85 g/l. Kamayishi (gipoproteinemiya) - ochlik, jigar/buyrak kasalligida; oshishi - suvsizlanish, ba'zi kasalliklarda.
+
+Q: 8. Siydikning patologik komponentlarini aniqlash (oqsil, glyukoza, keton tanachalar).
+A: Oqsil (proteinuriya) - sulfosalitsil kislota bilan loyqalanish; glyukoza (glyukozuriya) - fermentativ test-poloskalar; keton tanachalar - natriy nitroprussid bilan rang reaksiyasi. Sog'lom odamda bular topilmaydi yoki izlari bo'ladi; topilishi buyrak yoki modda almashinuvi buzilishini (diabet) ko'rsatadi.
+
+Q: 9. So'lakning pH va kaltsiy/fosfat tarkibini baholash.
+A: So'lak pH si indikator yoki pH-metr bilan o'lchanadi (norma ~6,5-7,5). pH ning kislota tomonga siljishi tish emalining demineralizatsiyasiga moyillik yaratadi. Ca va fosfat miqdori so'lakning minerallashtiruvchi qobiliyatini belgilaydi.
+
+
+H2: III. VAZIYATLI MASALALAR
+
+Q: 1. Bemorda qonda glyukoza 12 mmol/l, siydikda glyukoza va keton tanachalar aniqlandi. Tashxis va mexanizmni izohlang.
+A: Bu qandli diabetga xos manzara (giperglikemiya + glyukozuriya + ketonuriya). Insulin yetishmasligi tufayli glyukoza hujayraga kira olmaydi - qonda ko'payadi va buyrak chegarasidan oshib siydikka o'tadi. Energiya yetishmasligi yog'lar parchalanishini kuchaytiradi, jigarda keton tanachalar ortib ketoatsidoz rivojlanadi. Davo - insulin va parhez.
+
+Q: 2. Bolada suyaklar deformatsiyasi, tishlar kech chiqishi kuzatildi. Qaysi vitamin yetishmovchiligi va biokimyoviy sababi?
+A: Bu raxit - D vitamini yetishmovchiligi. D vitamini ichakdan Ca va P so'rilishini ta'minlaydi; yetishmasa qonda Ca/P pasayadi, suyak va tish minerallashuvi buziladi. Natijada suyaklar yumshaydi va deformatsiyalanadi, tishlar kech va nuqsonli chiqadi. Davo va profilaktika - D vitamini, quyosh nuri, Ca/P ga boy ovqat.
+
+Q: 3. Bemorda ovqatda C vitamini yetishmaydi; milklardan qon ketishi, tishlar bo'shashishi kuzatildi. Biokimyoviy mexanizmi?
+A: Bu singa (skorbut) - C vitamini (askorbin kislota) yetishmovchiligi. C vitamini kollagen sintezida prolin va lizinning gidroksillanishida zarur. Yetishmasa to'liq qiymatli kollagen hosil bo'lmaydi, qon tomir devori va biriktiruvchi to'qima zaiflashadi - milklardan qon ketadi, tishlar bo'shaydi, jarohatlar yomon bitadi.
+
+Q: 4. Tish emalida oq dog' paydo bo'lib, keyin kovak hosil bo'ldi. Kariyesning biokimyoviy mexanizmini tushuntiring.
+A: Og'iz bo'shlig'idagi bakteriyalar uglevodlarni (ayniqsa saxarozani) fermentlab organik kislotalar hosil qiladi, og'iz pH si pasayadi. Kislotali muhitda emal gidroksiapatiti eriydi (demineralizatsiya) - dastlab oq dog', so'ng to'qima yemirilib kovak (kariyes) hosil bo'ladi. Ftor va so'lakning bufer/minerallashtiruvchi ta'siri himoya qiladi.
+
+Q: 5. Jigar kasalligi bemorida qonda ammiak oshgan, ong xiralashgan. Sababi nimada?
+A: Jigar zararlanganda mochevina (ornitin) sikli izdan chiqadi, ammiak mochevinaga aylantirilmay qonda to'planadi (giperammoniemiya). Ammiak miya uchun zaharli - bu jigar (gepatik) ensefalopatiyaga olib keladi. Davoda oqsil cheklanadi, ammiak hosil bo'lishini kamaytiruvchi choralar ko'riladi.
+
+Q: 6. Uzoq ochlikdagi odamda qonda keton tanachalar oshgan. Buni biokimyoviy jihatdan izohlang.
+A: Ochlikda glikogen zaxirasi tugaydi, energiya uchun yog'lar intensiv parchalanadi. Yog' kislotalar beta-oksidlanib ko'p atsetil-KoA hosil qiladi; oksaloatsetat glyukoneogenezga ketgani uchun atsetil-KoA Krebs sikliga to'liq kira olmaydi va jigarda keton tanachalarga aylanadi. Keton tanachalar miya va mushak uchun muqobil energiya manbai bo'ladi.
+
+Q: 7. AlT va AsT fermentlari faolligi qonda keskin oshgan bemor. Bu nimadan dalolat beradi?
+A: AlT (asosan jigarda) va AsT (jigar, yurak mushagida) hujayra ichi fermentlari. Qonda oshishi hujayralar shikastlanib fermentlar qonga chiqqanini ko'rsatadi: AlT ning kuchli oshishi - jigar kasalligi (gepatit), AsT ning oshishi - miokard infarkti yoki jigar zararlanishi belgisi. Bu - klinik (enzimodiagnostika) ahamiyatga ega.
+
+Q: 8. Bemorda nafas tezlashib, qon pH si 7,25 ga tushgan (atsidoz). Organizm buni qanday kompensatsiya qiladi?
+A: Metabolik atsidozda (masalan, ketoatsidoz) qonda H+ ortadi. Kompensatsiya: 1) bufer sistemalar (bikarbonat) H+ ni neytrallaydi; 2) o'pka nafasni tezlashtirib CO2 chiqaradi (respirator kompensatsiya); 3) buyrak H+ ni chiqarib bikarbonatni qaytadan so'radi. Shu yo'llar bilan pH normaga yaqinlashtiriladi.
+
+H2: Eslatma
+A: Ushbu hujjat skanerlangan PDF matni texnik sabablarga ko'ra avtomatik o'qib bo'linmagani uchun stomatologiya fakulteti biokimyo fanining standart dasturi asosida tayyorlandi. Agar sizdagi aniq variant savollarini matn ko'rinishida yuborsangiz, ularga moslab javoblar qo'shib beraman.
